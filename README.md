@@ -239,6 +239,33 @@ TRUSTLENS AI provides **advisory risk assessment** and highlights **potential** 
 
 ---
 
+## Deploy on Streamlit Community Cloud
+
+TRUSTLENS AI is ready to deploy on [Streamlit Community Cloud](https://share.streamlit.io).
+
+**Steps:**
+
+1. Push your repo to GitHub (already done for pk-sahu-19/Trustlens-AI).
+2. Go to https://share.streamlit.io and sign in with GitHub.
+3. Click **New app**.
+4. Select:
+   - Repository: pk-sahu-19/Trustlens-AI
+   - Branch: main
+   - Main file path: pp.py
+5. (Optional) Set the Python version to 3.11 under **Advanced settings**.
+6. Click **Deploy!**
+
+Notes:
+- The app works on Streamlit Cloud without Ollama because fraud detection, company
+  investigation, and matching use fast deterministic heuristics as the primary path.
+  The local Ollama LLM is an optional enhancement (use_llm=True).
+- Uploaded files are written to data/uploads/ (created at runtime). The filesystem
+  is ephemeral, so uploaded files do not persist across app restarts.
+- Add a .streamlit/secrets.toml only if you need to store secrets; the app does
+  not require any by default.
+
+---
+
 ## License
 
 This project is provided for educational and research purposes. Add a license of your choice (e.g. MIT) before public distribution.
