@@ -68,10 +68,10 @@ with st.form("analyse_form"):
     col1, col2, col3 = st.columns(3)
     with col1:
         company_name = st.text_input("Company name")
-        email = st.text_input("Contact email")
+        email = st.text_input("Contact email *")
     with col2:
-        website = st.text_input("Company website")
-        phone = st.text_input("Contact phone")
+        website = st.text_input("Company website *")
+        phone = st.text_input("Contact phone *")
     with col3:
         job_description = st.text_area(
             "Job description (paste if different from PDF)",
