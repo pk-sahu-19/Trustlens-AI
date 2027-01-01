@@ -69,7 +69,7 @@ tab_analyze, tab_resume, tab_dashboard = st.tabs(
 with tab_analyze:
     with st.form("analyse_form"):
         st.subheader("1. Upload recruitment document (PDF)")
-        uploaded = st.file_uploader("Upload a PDF job description / offer letter", type=["pdf"])
+        uploaded = st.file_uploader("Upload a PDF job description", type=["pdf"])
 
         st.subheader("2. Candidate profile")
         candidate_profile = st.text_area(
@@ -248,7 +248,7 @@ with tab_analyze:
 # TAB 2: Resume Match
 # =====================================================================
 with tab_resume:
-    st.subheader("📄 AI-Powered Resume & Job Matching")
+    st.subheader("📄 Resume & Job Matching")
     st.write("Upload your resume (PDF) and a job description to get a compatibility score.")
 
     resume_file = st.file_uploader("Upload your resume (PDF)", type=["pdf"], key="resume_uploader")
