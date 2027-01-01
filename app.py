@@ -311,6 +311,18 @@ with tab_resume:
         st.write("**Education gap:** " + mr.get("education_gap", "—"))
         st.write("**Recommendation:** " + mr.get("recommendation", "—"))
 
+        st.divider()
+        st.subheader("💾 Export Match Report")
+        import json as _json
+        from datetime import datetime as _dt
+        match_json = _json.dumps(mr, indent=2, default=str)
+        st.download_button(
+            "Download match report (JSON)",
+            data=match_json,
+            file_name=f"trustlens_match_{_dt.now().strftime('%Y%m%d_%H%M%S')}.json",
+            mime="application/json",
+        )
+
 # =====================================================================
 # TAB 3: Dashboard
 # =====================================================================
