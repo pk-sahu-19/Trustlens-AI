@@ -146,8 +146,8 @@ streamlit run app.py
 
 Then:
 1. Open the shown local URL in your browser.
-2. Upload a **PDF** job description or offer letter.
-3. (Optional) provide your candidate profile, company details, and a job description.
+2. Upload a **PDF** offer letter.
+3. Provide your candidate profile, company details, and a job description.
 4. Click **Analyse opportunity**.
 5. Review the risk score, indicators, evidence verification, company notes, and match score.
 6. Download the JSON report.
