@@ -57,7 +57,7 @@ with st.form("analyse_form"):
     st.subheader("1. Upload recruitment document (PDF)")
     uploaded = st.file_uploader("Upload a PDF job description / offer letter", type=["pdf"])
 
-    st.subheader("2. Candidate profile (optional)")
+    st.subheader("2. Candidate profile")
     candidate_profile = st.text_area(
         "Your skills, education and experience",
         placeholder="e.g. B.Tech Computer Science, Python, Java, 1 year internship experience...",
@@ -95,6 +95,10 @@ def _ensure_dir(path: str) -> None:
 if submitted:
     if not uploaded:
         st.error("Please upload a PDF document first.")
+        st.stop()
+
+    if not candidate_profile.strip() or not job_description.strip():
+        st.error("Candidate profile and Job description are required.")
         st.stop()
 
     _ensure_dir("data/uploads")
